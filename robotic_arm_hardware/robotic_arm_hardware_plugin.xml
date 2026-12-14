@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<library path="robotic_arm_hardware">
+  <class
+    name="robotic_arm_hardware/RoboticArmHardware"
+    type="robotic_arm_hardware::RoboticArmHardware"
+    base_class_type="hardware_interface::SystemInterface">
+
+    <description>
+      ROS 2 hardware interface for the PCA9685 robotic arm.
+    </description>
+
+  </class>
+</library>
